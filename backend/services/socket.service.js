@@ -12,10 +12,12 @@ export function initSocket(server) {
   io = new Server(server, {
     cors: {
       origin: [
-        process.env.CLIENT_URL || 'http://localhost:5173',
+        process.env.CLIENT_URL,
+        process.env.ADMIN_URL,
+        'http://localhost:5173',
         'http://localhost:5174',
         'http://localhost:5176',
-      ],
+      ].filter(Boolean),
       credentials: true,
     },
     pingTimeout: 30000,

@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://otaflick-api.onrender.com/api/$1"
+      "destination": "https://protector.otaflick.com.ng/api/$1"
     },
     {
       "source": "/(.*)",

@@ -20,9 +20,9 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: CLIENT_URL
-        sync: false   # https://otaflick-web.vercel.app (or your domain)
+        value: https://otaflick.com.ng
       - key: ADMIN_URL
-        sync: false   # https://otaflick-admin.vercel.app
+        value: https://dashboard.otaflick.com.ng
       - key: PAYMENT_PROVIDER
         value: paystack
       - key: PAYSTACK_PUBLIC_KEY
