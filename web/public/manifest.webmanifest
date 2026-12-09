@@ -1,0 +1,16 @@
+{
+  "name": "Otaflick — Trade with confidence",
+  "short_name": "Otaflick",
+  "description": "Secure payments for products and services. Agree on the terms, fund the transaction, receive what you paid for, and release the money when the deal is fulfilled.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1628",
+  "icons": [
+    {
+      "src": "/logo.jpeg",
+      "sizes": "1280x853",
+      "type": "image/jpeg"
+    }
+  ]
+}

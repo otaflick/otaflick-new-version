@@ -1,0 +1,19 @@
+{
+  "name": "otaflick",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix web && npm install --prefix admin",
+    "dev": "concurrently -n backend,web,admin -c blue,magenta,green \"npm run dev --prefix backend\" \"npm run dev --prefix web\" \"npm run dev --prefix admin\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix web",
+    "dev:admin": "npm run dev --prefix admin",
+    "build": "npm run build --prefix web && npm run build --prefix admin",
+    "build:web": "npm run build --prefix web",
+    "build:admin": "npm run build --prefix admin",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

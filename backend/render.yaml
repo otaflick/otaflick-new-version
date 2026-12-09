@@ -1,0 +1,49 @@
+# Render blueprint for the Otaflick backend (Express + MongoDB + WebSockets).
+# Vercel can't host this — it needs a long-running Node process.
+# 1. Push repo to GitHub.
+# 2. Render Dashboard → New → Blueprint → point at this repo.
+# 3. Fill in the env vars marked "sync: false" in the dashboard.
+services:
+  - type: web
+    name: otaflick-api
+    runtime: node
+    plan: starter
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node bin/www.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false   # https://otaflick-web.vercel.app (or your domain)
+      - key: ADMIN_URL
+        sync: false   # https://otaflick-admin.vercel.app
+      - key: PAYMENT_PROVIDER
+        value: paystack
+      - key: PAYSTACK_PUBLIC_KEY
+        sync: false
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
+      - key: MAILTRAP_API_TOKEN
+        sync: false
+      - key: SMTP_FROM_EMAIL
+        value: no-reply@otaflick.com.ng
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: R2_ENDPOINT
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET
+        sync: false
+      - key: R2_PUBLIC_URL
+        sync: false

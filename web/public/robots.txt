@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://otaflick.com/sitemap.xml
+
+# Don't index admin portal or auth pages
+Disallow: /admin
+Disallow: /login
+Disallow: /register
