@@ -1,6 +1,7 @@
 import { Server } from 'socket.io';
 import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
+import { connectDB } from '../config/db.js';
 
 let io = null;
 
@@ -31,6 +32,7 @@ export function initSocket(server) {
       if (!token) return next(new Error('Authentication required'));
 
       const decoded = jwt.verify(token, process.env.JWT_SECRET);
+      await connectDB(process.env.MONGO_URI); // no-op once connected (cached)
       const user = await User.findById(decoded.userId).select('_id email name role').lean();
       if (!user) return next(new Error('User not found'));
 
