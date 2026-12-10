@@ -80,8 +80,8 @@ export default function Footer() {
               <p className="font-semibold text-stone-700">Otaflick Technologies Ltd.</p>
               <p>Plot 12, Residential Layout<br />Benin City, Edo State<br />Nigeria</p>
               <p className="pt-2">
-                <a href="mailto:support@otaflick.com" className="transition-colors hover:text-brand-600">
-                  support@otaflick.com
+                <a href="mailto:support@otaflick.com.ng" className="transition-colors hover:text-brand-600">
+                  support@otaflick.com.ng
                 </a>
               </p>
             </address>

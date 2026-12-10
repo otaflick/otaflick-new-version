@@ -88,7 +88,7 @@ export default function DisputePolicy() {
       <Section title="9. Contact">
         <p>
           Questions about a dispute or this policy? Email{" "}
-          <a href="mailto:support@otaflick.com" className="font-semibold text-brand-600 hover:underline">support@otaflick.com</a>{" "}
+          <a href="mailto:support@otaflick.com.ng" className="font-semibold text-brand-600 hover:underline">support@otaflick.com.ng</a>{" "}
           or write to Otaflick Technologies Ltd., Plot 12, Residential Layout, Benin
           City, Edo State, Nigeria.
         </p>

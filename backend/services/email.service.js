@@ -54,7 +54,7 @@ export async function sendEmail({ to, subject, html }) {
 // Invoice-style header used by all transactional emails
 function invoiceHeader(ref, date) {
   return `<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #1c1917;padding-bottom:16px;margin-bottom:24px;">
-    <div><span style="font-size:22px;font-weight:800;color:#1c1917;">Otaflick</span><br/><span style="font-size:11px;color:#94a3b8;">otaflick.com</span></div>
+    <div><span style="font-size:22px;font-weight:800;color:#1c1917;">Otaflick</span><br/><span style="font-size:11px;color:#94a3b8;">otaflick.com.ng</span></div>
     <div style="text-align:right;"><span style="font-size:13px;font-weight:700;color:#1c1917;">INVOICE</span><br/><span style="font-size:12px;color:#64748b;">Ref: ${ref}</span><br/><span style="font-size:12px;color:#64748b;">${date}</span></div></div>`;
 }
 

@@ -68,7 +68,7 @@ export default function Privacy() {
           We protect your data with encryption in transit, hashed credentials,
           role-based access controls, rate limiting, signature-verified payment
           webhooks, and immutable audit logging. No system is perfectly secure;
-          notify us immediately at <a href="mailto:support@otaflick.com" className="font-semibold text-brand-600 hover:underline">support@otaflick.com</a> if you suspect unauthorised access.
+          notify us immediately at <a href="mailto:support@otaflick.com.ng" className="font-semibold text-brand-600 hover:underline">support@otaflick.com.ng</a> if you suspect unauthorised access.
         </p>
       </Section>
 
@@ -81,7 +81,7 @@ export default function Privacy() {
           <li>Withdraw consent where processing is based on consent.</li>
         </ul>
         <p>
-          To exercise any right, email <a href="mailto:support@otaflick.com" className="font-semibold text-brand-600 hover:underline">support@otaflick.com</a>.
+          To exercise any right, email <a href="mailto:support@otaflick.com.ng" className="font-semibold text-brand-600 hover:underline">support@otaflick.com.ng</a>.
           We respond within 30 days.
         </p>
       </Section>
@@ -116,7 +116,7 @@ export default function Privacy() {
           We may update this policy from time to time; the "Last updated" date above
           reflects the current version. For privacy questions or requests, contact
           Otaflick Technologies Ltd., Plot 12, Residential Layout, Benin City, Edo
-          State, Nigeria, or email <a href="mailto:support@otaflick.com" className="font-semibold text-brand-600 hover:underline">support@otaflick.com</a>.
+          State, Nigeria, or email <a href="mailto:support@otaflick.com.ng" className="font-semibold text-brand-600 hover:underline">support@otaflick.com.ng</a>.
         </p>
       </Section>
     </LegalPage>

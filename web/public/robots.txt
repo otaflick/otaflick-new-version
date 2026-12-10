@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://otaflick.com/sitemap.xml
+Sitemap: https://otaflick.com.ng/sitemap.xml
 
 # Don't index admin portal or auth pages
 Disallow: /admin

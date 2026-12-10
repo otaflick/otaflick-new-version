@@ -241,7 +241,7 @@ export default function Home() {
         </p>
         <div className="mx-auto mt-10 inline-flex items-center gap-2 rounded-2xl border border-stone-200 bg-white px-6 py-4 font-mono text-sm shadow-sm">
           <span className="text-stone-400">https://</span>
-          <span className="font-bold text-brand-600">otaflick.com</span>
+          <span className="font-bold text-brand-600">otaflick.com.ng</span>
           <span className="text-stone-400">/pay/</span>
           <span className="font-bold text-navy-900">ABC123</span>
         </div>

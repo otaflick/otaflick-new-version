@@ -1,0 +1,25 @@
+# Otaflick
+
+> Otaflick is a Nigerian escrow platform for secure payments on products and services.
+> Headquartered in Benin City, Edo State, Nigeria (Otaflick Technologies Ltd.).
+
+Otaflick lets buyers and sellers agree on transaction terms, fund the deal, receive
+the goods or services, and release payment only when the deal is fulfilled. It
+protects both parties from fraud in peer-to-peer and service transactions.
+
+## Key pages
+
+- [Home](https://otaflick.com.ng/): Overview of the escrow service
+- [How it works](https://otaflick.com.ng/how-it-works): Step-by-step escrow process
+- [Pricing](https://otaflick.com.ng/pricing): Fees and transaction costs
+- [Security](https://otaflick.com.ng/security): How funds and disputes are protected
+- [FAQ](https://otaflick.com.ng/faq): Common questions about escrow transactions
+- [Terms of Service](https://otaflick.com.ng/terms): Legal terms governing use
+- [Privacy Policy](https://otaflick.com.ng/privacy): How personal data is collected and used
+- [Dispute Policy](https://otaflick.com.ng/dispute-policy): How transaction disputes are resolved
+
+## Contact
+
+- Email: support@otaflick.com.ng
+- Address: Plot 12, Residential Layout, Benin City, Edo State, Nigeria
+- Website: https://otaflick.com.ng
