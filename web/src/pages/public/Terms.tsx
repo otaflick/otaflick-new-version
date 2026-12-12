@@ -2,7 +2,7 @@ import LegalPage, { Section } from '../../components/LegalPage';
 
 export default function Terms() {
   return (
-    <LegalPage title="Terms of Service" updated="December 2026">
+    <LegalPage title="Terms of Service" updated="December 2026" metaTitle="Terms of Service — Otaflick Escrow" metaDescription="The terms governing use of Otaflick, the Nigerian escrow and transaction-protection platform. Covers accounts, transactions, fees, disputes and Nigerian law.">
       <Section title="1. About Otaflick">
         <p>
           Otaflick Technologies Ltd. ("Otaflick", "we", "us") is a transaction protection

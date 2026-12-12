@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, formatNaira } from '../../api';
+import PageMeta from '../../components/PageMeta';
 
 export default function Pricing() {
   const [pricing, setPricing] = useState<any>(null);
@@ -23,6 +24,10 @@ export default function Pricing() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-16">
+      <PageMeta
+        title="Otaflick Pricing — 5% Free Plan, 3% Capped on PRO"
+        description="Otaflick fees: 5% platform fee on free accounts, or 3% capped at ₦4,500 per transaction on PRO (₦1,000/month). Payment-processing charges shown at checkout."
+      />
       <h1 className="text-center text-4xl font-extrabold text-navy-900">Pricing</h1>
       <p className="mt-3 text-center text-slate-600">
         Simple, fair fees. {free}% on FREE accounts, just {pro}% on PRO — capped at {formatNaira(proCap)} per transaction.

@@ -2,7 +2,7 @@ import LegalPage, { Section } from '../../components/LegalPage';
 
 export default function DisputePolicy() {
   return (
-    <LegalPage title="Dispute Resolution Policy" updated="December 2026">
+    <LegalPage title="Dispute Resolution Policy" updated="December 2026" metaTitle="Dispute Resolution Policy — Otaflick" metaDescription="How transaction disputes are opened, reviewed and resolved on Otaflick — evidence, locked funds, resolution outcomes and appeals.">
       <Section title="1. Purpose">
         <p>
           This policy explains how disputes between transaction parties are opened,

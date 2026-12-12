@@ -1,3 +1,5 @@
+import PageMeta from '../../components/PageMeta';
+
 const ITEMS = [
   ['Backend authorization', 'Every transaction operation verifies your relationship to the transaction before it runs.'],
   ['Input validation', 'Every API input is validated server-side.'],
@@ -12,6 +14,10 @@ const ITEMS = [
 export default function Security() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-20">
+      <PageMeta
+        title="Security — How Otaflick Protects Your Transactions"
+        description="How Otaflick keeps escrow transactions safe: backend authorization, signature-verified payment webhooks, immutable ledger, audit trail and rate limiting."
+      />
       <p className="text-center text-sm font-semibold uppercase tracking-widest text-brand-600">Trust &amp; safety</p>
       <h1 className="mt-3 text-center text-4xl font-extrabold text-navy-900 md:text-5xl">Security</h1>
       <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-stone-600">

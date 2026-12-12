@@ -1,8 +1,13 @@
 import type { ReactNode } from 'react';
+import PageMeta from './PageMeta';
 
-export default function LegalPage({ title, updated, children }: { title: string; updated: string; children: ReactNode }) {
+export default function LegalPage({ title, updated, metaTitle, metaDescription, children }: { title: string; updated: string; metaTitle?: string; metaDescription?: string; children: ReactNode }) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-20">
+      <PageMeta
+        title={metaTitle ?? `${title} — Otaflick`}
+        description={metaDescription ?? `Otaflick ${title.toLowerCase()} — Otaflick Technologies Ltd., Benin City, Edo State, Nigeria.`}
+      />
       <p className="text-sm font-semibold uppercase tracking-widest text-brand-600">Legal</p>
       <h1 className="mt-3 font-display text-4xl font-extrabold text-navy-900 md:text-5xl">{title}</h1>
       <p className="mt-3 text-sm text-stone-500">Last updated: {updated} · Otaflick Technologies Ltd., Benin City, Edo State, Nigeria</p>

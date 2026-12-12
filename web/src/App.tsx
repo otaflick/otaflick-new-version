@@ -11,6 +11,8 @@ import FAQ from './pages/public/FAQ';
 import Terms from './pages/public/Terms';
 import Privacy from './pages/public/Privacy';
 import DisputePolicy from './pages/public/DisputePolicy';
+import GuidePage from './components/GuidePage';
+import { GUIDE_LIST } from './pages/public/guides';
 import Login from './pages/public/Login';
 import Register from './pages/public/Register';
 import Invitation from './pages/public/Invitation';
@@ -44,6 +46,9 @@ export default function App() {
       <Route path="/terms" element={<PublicShell><Terms /></PublicShell>} />
       <Route path="/privacy" element={<PublicShell><Privacy /></PublicShell>} />
       <Route path="/dispute-policy" element={<PublicShell><DisputePolicy /></PublicShell>} />
+      {GUIDE_LIST.map((g) => (
+        <Route key={g.path} path={g.path} element={<PublicShell><GuidePage guide={g} /></PublicShell>} />
+      ))}
       <Route path="/login" element={<PublicShell><Login /></PublicShell>} />
       <Route path="/register" element={<PublicShell><Register /></PublicShell>} />
       <Route path="/invite/:ref" element={<Invitation />} />

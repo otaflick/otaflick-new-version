@@ -1,18 +1,21 @@
 # Otaflick
 
-> Otaflick is a Nigerian escrow platform for secure payments on products and services.
-> Headquartered in Benin City, Edo State, Nigeria (Otaflick Technologies Ltd.).
+> Otaflick is a Nigerian escrow and transaction-protection platform that helps buyers and sellers trade more confidently online. It helps protect transactions between people buying and selling through social media (Instagram, WhatsApp, Jiji), online marketplaces and independent stores. Headquartered in Benin City, Edo State, Nigeria (Otaflick Technologies Ltd.).
 
-Otaflick lets buyers and sellers agree on transaction terms, fund the deal, receive
-the goods or services, and release payment only when the deal is fulfilled. It
-protects both parties from fraud in peer-to-peer and service transactions.
+Otaflick lets buyers and sellers agree on transaction terms, fund the deal through Paystack, receive the goods or services, and release payment only when the deal is fulfilled. The seller creates a transaction and sends a payment link; the buyer pays and the funds are held in escrow until the buyer approves delivery or the inspection window expires. Disputes can be opened within 14 days with evidence; funds are locked while reviewed. Platform fees: 5% on free accounts, 3% capped at ₦4,500 per transaction on PRO plans, plus payment-processing charges. Otaflick is not a wallet — money movement is handled through regulated payment infrastructure.
 
 ## Key pages
 
 - [Home](https://otaflick.com.ng/): Overview of the escrow service
-- [How it works](https://otaflick.com.ng/how-it-works): Step-by-step escrow process
-- [Pricing](https://otaflick.com.ng/pricing): Fees and transaction costs
-- [Security](https://otaflick.com.ng/security): How funds and disputes are protected
+- [How it works](https://otaflick.com.ng/how-it-works): The 7-step escrow process
+- [How escrow works](https://otaflick.com.ng/how-escrow-works): Guide to escrow for Nigerian online buyers
+- [Avoid online shopping scams](https://otaflick.com.ng/avoid-online-shopping-scams): Red flags and how escrow prevents them
+- [Buy safely on Instagram](https://otaflick.com.ng/buy-safely-on-instagram): Step-by-step guide for Instagram vendor purchases
+- [WhatsApp escrow](https://otaflick.com.ng/whatsapp-escrow): Protect WhatsApp deals with escrow
+- [Buyer protection](https://otaflick.com.ng/buyer-protection): How Otaflick protects buyers
+- [Seller protection](https://otaflick.com.ng/seller-protection): How Otaflick protects sellers
+- [Pricing](https://otaflick.com.ng/pricing): Fees — 5% free, 3% capped ₦4,500 on PRO
+- [Security](https://otaflick.com.ng/security): Platform security and audit controls
 - [FAQ](https://otaflick.com.ng/faq): Common questions about escrow transactions
 - [Terms of Service](https://otaflick.com.ng/terms): Legal terms governing use
 - [Privacy Policy](https://otaflick.com.ng/privacy): How personal data is collected and used

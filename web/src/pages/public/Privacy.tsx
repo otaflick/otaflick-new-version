@@ -2,7 +2,7 @@ import LegalPage, { Section } from '../../components/LegalPage';
 
 export default function Privacy() {
   return (
-    <LegalPage title="Privacy Policy" updated="December 2026">
+    <LegalPage title="Privacy Policy" updated="December 2026" metaTitle="Privacy Policy — Otaflick" metaDescription="How Otaflick collects, uses and protects your personal data on its Nigerian escrow platform — account data, transactions, payments and your rights.">
       <Section title="1. Who We Are">
         <p>
           Otaflick Technologies Ltd. ("Otaflick", "we", "us") operates the Otaflick

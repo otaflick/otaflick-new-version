@@ -8,6 +8,15 @@ const PRODUCT_LINKS = [
   { to: '/faq', label: 'FAQ' },
 ];
 
+const GUIDE_LINKS = [
+  { to: '/how-escrow-works', label: 'How Escrow Works' },
+  { to: '/avoid-online-shopping-scams', label: 'Avoid Shopping Scams' },
+  { to: '/buy-safely-on-instagram', label: 'Buy Safely on Instagram' },
+  { to: '/whatsapp-escrow', label: 'WhatsApp Escrow' },
+  { to: '/buyer-protection', label: 'Buyer Protection' },
+  { to: '/seller-protection', label: 'Seller Protection' },
+];
+
 const LEGAL_LINKS = [
   { to: '/terms', label: 'Terms of Service' },
   { to: '/privacy', label: 'Privacy Policy' },
@@ -20,7 +29,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-stone-200 bg-[#faf9f7]">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
             <Logo />
@@ -50,6 +59,20 @@ export default function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-widest text-stone-900">Product</h3>
             <ul className="mt-4 space-y-3 text-sm">
               {PRODUCT_LINKS.map((l) => (
+                <li key={l.to}>
+                  <Link to={l.to} className="text-stone-500 transition-colors hover:text-brand-600">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Guides */}
+          <div>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-stone-900">Guides</h3>
+            <ul className="mt-4 space-y-3 text-sm">
+              {GUIDE_LINKS.map((l) => (
                 <li key={l.to}>
                   <Link to={l.to} className="text-stone-500 transition-colors hover:text-brand-600">
                     {l.label}

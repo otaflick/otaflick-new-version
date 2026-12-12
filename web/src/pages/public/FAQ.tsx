@@ -1,4 +1,7 @@
-const FAQS = [
+import PageMeta from '../../components/PageMeta';
+import JsonLd from '../../components/JsonLd';
+
+const FAQS: [string, string][] = [
   ['Do I need a separate buyer and seller account?', 'No. Every user has one universal Otaflick account. Your role — buyer, seller, client or freelancer — is determined by the transaction.'],
   ['We met on WhatsApp/Jiji/Instagram. Can we still use Otaflick?', 'Yes. Otaflick does not need to be the marketplace where you met. It provides the transaction layer between you. Bring the transaction here.'],
   ['When is money released?', 'Only after the transaction meets its release conditions: the buyer approves (or the inspection period expires with no valid dispute) and the payout is confirmed by the payment provider.'],
@@ -12,6 +15,21 @@ const FAQS = [
 export default function FAQ() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16">
+      <PageMeta
+        title="Otaflick FAQ — Escrow, Fees, Disputes & More"
+        description="Answers to common questions about Otaflick escrow transactions in Nigeria: how payments are held, when money is released, fees, milestones, disputes and referrals."
+      />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: FAQS.map(([q, a]) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        }}
+      />
       <h1 className="text-center text-4xl font-extrabold text-navy-900">Frequently Asked Questions</h1>
       <div className="mt-10 space-y-3">
         {FAQS.map(([q, a]) => (

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import FlowDiagram from '../../components/FlowDiagram';
+import PageMeta from '../../components/PageMeta';
 
 const STEPS = [
   {
@@ -35,6 +36,10 @@ const STEPS = [
 export default function HowItWorks() {
   return (
     <div>
+      <PageMeta
+        title="How Otaflick Works — 7-Step Escrow Process"
+        description="Create a transaction, send a secure payment link, buyer pays through Paystack, funds held in escrow, seller delivers, buyer approves, funds released. See the full Otaflick escrow process."
+      />
       {/* Hero */}
       <section className="relative overflow-hidden py-24 text-center">
         <div className="absolute inset-0 bg-[radial-gradient(55%_45%_at_50%_0%,rgba(249,115,22,0.12),transparent_70%)]" />

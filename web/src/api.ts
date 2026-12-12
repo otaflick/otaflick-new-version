@@ -19,10 +19,11 @@ export class ApiError extends Error {
 const BASE = '/api';
 
 export function getToken(): string | null {
-  return localStorage.getItem('otaflick_token');
+  return typeof localStorage === 'undefined' ? null : localStorage.getItem('otaflick_token');
 }
 
 export function setToken(token: string | null) {
+  if (typeof localStorage === 'undefined') return;
   if (token) localStorage.setItem('otaflick_token', token);
   else localStorage.removeItem('otaflick_token');
 }

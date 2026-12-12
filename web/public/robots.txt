@@ -1,10 +1,58 @@
+# Default rules for all crawlers (search engines, AI bots, etc.)
 User-agent: *
 Allow: /
-
-# Sitemap
-Sitemap: https://otaflick.com.ng/sitemap.xml
-
-# Don't index admin portal or auth pages
 Disallow: /admin
 Disallow: /login
 Disallow: /register
+
+# AI search & answer engines — explicitly welcome
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+# Sitemap
+Sitemap: https://otaflick.com.ng/sitemap.xml

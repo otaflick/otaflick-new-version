@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { formatNaira } from '../../api';
 import FlowDiagram from '../../components/FlowDiagram';
+import PageMeta from '../../components/PageMeta';
 
 const CHECK = (
   <svg className="h-4 w-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" /></svg>
@@ -54,6 +55,10 @@ function HeroVisual() {
 export default function Home() {
   return (
     <div>
+      <PageMeta
+        title="Otaflick — Secure escrow payments for Nigerian buyers & sellers"
+        description="Otaflick is a Nigerian escrow platform for products and services. Agree on the terms, fund the transaction through Paystack, receive what you paid for, and release the money only when the deal is fulfilled."
+      />
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(55%_45%_at_75%_15%,rgba(249,115,22,0.13),transparent_70%)]" />
