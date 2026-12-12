@@ -1,11 +1,14 @@
-# Default rules for all crawlers (search engines, AI bots, etc.)
+# All crawlers are welcome — search engines and AI assistants alike.
+# The wildcard group below already permits everything; the explicit
+# AI-crawler groups exist for clarity and to keep the same disallow rules.
+
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /login
 Disallow: /register
 
-# AI search & answer engines — explicitly welcome
+# ---- AI search & assistant crawlers ----
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin
@@ -18,13 +21,25 @@ Disallow: /admin
 Disallow: /login
 Disallow: /register
 
-User-agent: Claude-SearchBot
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: ClaudeBot
 Allow: /
 Disallow: /admin
 Disallow: /login
 Disallow: /register
 
 User-agent: Claude-User
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Claude-SearchBot
 Allow: /
 Disallow: /admin
 Disallow: /login
@@ -49,6 +64,97 @@ Disallow: /login
 Disallow: /register
 
 User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+# ---- AI training & data crawlers ----
+User-agent: meta-externalagent
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Bytespider
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: CCBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: YouBot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: ai2bot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Diffbot
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: omgili
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: VelenPublicWebCrawler
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: Webzio-Extended
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+
+User-agent: TimpiBot
 Allow: /
 Disallow: /admin
 Disallow: /login
