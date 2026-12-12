@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, formatNaira } from '../../api';
 import PageMeta from '../../components/PageMeta';
+import Reveal, { RevealGroup } from '../../components/Reveal';
 
 export default function Pricing() {
   const [pricing, setPricing] = useState<any>(null);
@@ -28,13 +29,15 @@ export default function Pricing() {
         title="Otaflick Pricing — 5% Free Plan, 3% Capped on PRO"
         description="Otaflick fees: 5% platform fee on free accounts, or 3% capped at ₦4,500 per transaction on PRO (₦1,000/month). Payment-processing charges shown at checkout."
       />
-      <h1 className="text-center text-4xl font-extrabold text-navy-900">Pricing</h1>
-      <p className="mt-3 text-center text-slate-600">
-        Simple, fair fees. {free}% on FREE accounts, just {pro}% on PRO — capped at {formatNaira(proCap)} per transaction.
-      </p>
+      <Reveal className="text-center">
+        <h1 className="text-4xl font-extrabold text-navy-900">Pricing</h1>
+        <p className="mt-3 text-slate-600">
+          Simple, fair fees. {free}% on FREE accounts, just {pro}% on PRO — capped at {formatNaira(proCap)} per transaction.
+        </p>
+      </Reveal>
 
-      <div className="mt-12 grid gap-6 md:grid-cols-2">
-        <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+      <RevealGroup className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="spotlight rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
           <h2 className="text-xl font-bold text-navy-900">FREE</h2>
           <p className="mt-3 text-4xl font-extrabold text-navy-900">{formatNaira(0)}<span className="text-base font-normal text-slate-500">/forever</span></p>
           <p className="mt-4 text-lg font-semibold text-brand-500">{free}% platform fee</p>
@@ -43,7 +46,7 @@ export default function Pricing() {
             Get Started
           </Link>
         </div>
-        <div className="rounded-2xl border-2 border-brand-500 bg-white p-8 shadow-md">
+        <div className="spotlight rounded-2xl border-2 border-brand-500 bg-white p-8 shadow-md">
           <h2 className="text-xl font-bold text-brand-500">PRO</h2>
           <p className="mt-3 text-4xl font-extrabold text-navy-900">{formatNaira(1000)}<span className="text-base font-normal text-slate-500">/month</span></p>
           <p className="mt-4 text-lg font-semibold text-brand-500">Just {pro}% platform fee</p>
@@ -53,15 +56,17 @@ export default function Pricing() {
             Go Pro
           </Link>
         </div>
-      </div>
+      </RevealGroup>
 
       {/* PRO subscription tiers */}
-      <h2 className="mt-16 text-center text-2xl font-bold text-navy-900">Choose your PRO plan</h2>
-      <div className="mt-8 grid gap-6 md:grid-cols-3">
+      <Reveal className="mt-16 text-center">
+        <h2 className="text-2xl font-bold text-navy-900">Choose your PRO plan</h2>
+      </Reveal>
+      <RevealGroup className="mt-8 grid gap-6 md:grid-cols-3">
         {tiers.map((t) => (
           <div
             key={t.id}
-            className={`relative rounded-2xl border bg-white p-8 shadow-sm ${
+            className={`spotlight relative rounded-2xl border bg-white p-8 shadow-sm ${
               t.highlight ? 'border-2 border-brand-500' : 'border-slate-200'
             }`}
           >
@@ -83,10 +88,10 @@ export default function Pricing() {
             </Link>
           </div>
         ))}
-      </div>
+      </RevealGroup>
 
       {/* Refer & earn */}
-      <div className="mx-auto mt-12 max-w-2xl rounded-2xl border border-brand-500/30 bg-brand-500/5 p-8 text-center">
+      <Reveal delay={100} className="spotlight mx-auto mt-12 max-w-2xl rounded-2xl border border-brand-500/30 bg-brand-500/5 p-8 text-center">
         <h3 className="text-xl font-bold text-navy-900">Refer &amp; Earn {commission}%</h3>
         <p className="mt-2 text-sm text-slate-600">
           Every Otaflick user gets a personal referral code. When someone you refer
@@ -97,9 +102,9 @@ export default function Pricing() {
           1-month plan → you earn {formatNaira((pricing?.proPrice1Month ?? 1000) * commission / 100)} ·
           12-month plan → you earn {formatNaira((pricing?.proPrice12Months ?? 7000) * commission / 100)}
         </p>
-      </div>
+      </Reveal>
 
-      <div className="card mx-auto mt-12 max-w-md p-8">
+      <Reveal delay={150} className="card spotlight mx-auto mt-12 max-w-md p-8">
         <h3 className="font-bold text-navy-900">Example — {formatNaira(example)} transaction</h3>
         <div className="mt-4 space-y-2 text-sm">
           <div className="flex justify-between text-stone-600"><span>FREE platform fee ({free}%)</span><span>{formatNaira(example * free / 100)}</span></div>
@@ -108,7 +113,7 @@ export default function Pricing() {
             <span>PRO SAVES vs FREE</span><span>{formatNaira(example * free / 100 - proFeeExample)}</span>
           </div>
         </div>
-      </div>
+      </Reveal>
       <p className="mt-6 text-center text-xs text-slate-400">
         Fee configuration is dynamic and may be adjusted from platform settings.
       </p>

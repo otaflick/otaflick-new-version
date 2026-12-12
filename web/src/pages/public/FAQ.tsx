@@ -1,5 +1,6 @@
 import PageMeta from '../../components/PageMeta';
 import JsonLd from '../../components/JsonLd';
+import Reveal, { RevealGroup } from '../../components/Reveal';
 
 const FAQS: [string, string][] = [
   ['Do I need a separate buyer and seller account?', 'No. Every user has one universal Otaflick account. Your role — buyer, seller, client or freelancer — is determined by the transaction.'],
@@ -30,8 +31,10 @@ export default function FAQ() {
           })),
         }}
       />
-      <h1 className="text-center text-4xl font-extrabold text-navy-900">Frequently Asked Questions</h1>
-      <div className="mt-10 space-y-3">
+      <Reveal className="text-center">
+        <h1 className="text-4xl font-extrabold text-navy-900">Frequently Asked Questions</h1>
+      </Reveal>
+      <RevealGroup className="mt-10 space-y-3">
         {FAQS.map(([q, a]) => (
           <details key={q} className="group rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
             <summary className="cursor-pointer list-none font-semibold text-navy-900 marker:hidden">
@@ -42,7 +45,7 @@ export default function FAQ() {
             <p className="mt-3 text-sm text-slate-600">{a}</p>
           </details>
         ))}
-      </div>
+      </RevealGroup>
     </div>
   );
 }

@@ -21,7 +21,7 @@ export default function PublicNavbar() {
     }`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-stone-200/60 bg-[#faf9f7]/80 backdrop-blur-xl">
+    <header className="anim-fade-in sticky top-0 z-40 border-b border-stone-200/60 bg-[#faf9f7]/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Logo />
         <nav className="hidden items-center gap-1 md:flex">

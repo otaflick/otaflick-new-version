@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import FlowDiagram from '../../components/FlowDiagram';
 import PageMeta from '../../components/PageMeta';
+import Reveal from '../../components/Reveal';
 
 const STEPS = [
   {
@@ -44,9 +45,9 @@ export default function HowItWorks() {
       <section className="relative overflow-hidden py-24 text-center">
         <div className="absolute inset-0 bg-[radial-gradient(55%_45%_at_50%_0%,rgba(249,115,22,0.12),transparent_70%)]" />
         <div className="relative">
-          <p className="text-sm font-semibold uppercase tracking-widest text-brand-600">The process</p>
-          <h1 className="mt-3 font-display text-4xl font-extrabold text-navy-900 md:text-6xl">How It Works</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-stone-600">
+          <p className="anim-fade-up text-sm font-semibold uppercase tracking-widest text-brand-600" style={{ animationDelay: '0.05s' }}>The process</p>
+          <h1 className="anim-fade-up mt-3 font-display text-4xl font-extrabold text-navy-900 md:text-6xl" style={{ animationDelay: '0.15s' }}>How It Works</h1>
+          <p className="anim-fade-up mx-auto mt-5 max-w-2xl text-lg text-stone-600" style={{ animationDelay: '0.25s' }}>
             Seven steps. Two parties. Zero guesswork. Money only moves when the
             agreement says it should.
           </p>
@@ -56,13 +57,13 @@ export default function HowItWorks() {
       {/* Flow band */}
       <section className="border-y border-stone-200/70 bg-[#faf9f7] py-10">
         <div className="mx-auto max-w-6xl px-4">
-          <FlowDiagram />
+          <Reveal><FlowDiagram /></Reveal>
         </div>
       </section>
 
       {/* Timeline */}
       <section className="mx-auto max-w-4xl px-4 py-24">
-        <div className="relative">
+        <Reveal className="relative">
           {/* Rail */}
           <div className="absolute bottom-4 left-[27px] top-4 w-px bg-gradient-to-b from-brand-500 via-brand-500/40 to-stone-200 md:left-1/2" />
           <div className="space-y-10">
@@ -85,16 +86,16 @@ export default function HowItWorks() {
               );
             })}
           </div>
-        </div>
+        </Reveal>
 
-        <div className="mt-20 text-center">
+        <Reveal delay={150} className="mt-20 text-center">
           <Link to="/register" className="btn-primary px-9 py-4 text-base">
             Start Your First Transaction
           </Link>
           <p className="mt-4 text-sm text-stone-500">
             Questions? <Link to="/faq" className="font-semibold text-brand-600 hover:underline">Read the FAQ</Link>
           </p>
-        </div>
+        </Reveal>
       </section>
     </div>
   );

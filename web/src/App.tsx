@@ -1,4 +1,5 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
+import { useEffect } from 'react';
 import type { ReactNode } from 'react';
 import PublicNavbar from './components/PublicNavbar';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -11,6 +12,7 @@ import FAQ from './pages/public/FAQ';
 import Terms from './pages/public/Terms';
 import Privacy from './pages/public/Privacy';
 import DisputePolicy from './pages/public/DisputePolicy';
+import ScrollProgress from './components/ScrollProgress';
 import GuidePage from './components/GuidePage';
 import { GUIDE_LIST } from './pages/public/guides';
 import Login from './pages/public/Login';
@@ -35,8 +37,21 @@ function PublicShell({ children }: { children: ReactNode }) {
   );
 }
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }, [pathname]);
+  return null;
+}
+
 export default function App() {
+  const location = useLocation();
   return (
+    <>
+      <ScrollToTop />
+      <ScrollProgress />
+      <div key={location.pathname} className="page-enter">
     <Routes>
       <Route path="/" element={<PublicShell><Home /></PublicShell>} />
       <Route path="/how-it-works" element={<PublicShell><HowItWorks /></PublicShell>} />
@@ -65,5 +80,7 @@ export default function App() {
 
       <Route path="*" element={<PublicShell><div className="py-24 text-center"><h1 className="text-3xl font-bold text-navy-900">Page not found</h1></div></PublicShell>} />
     </Routes>
+      </div>
+    </>
   );
 }
